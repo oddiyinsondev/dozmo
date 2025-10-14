@@ -1,0 +1,137 @@
+{
+  "triggers": [
+    {
+      "id": "T1",
+      "name": "CS 003 white",
+      "image": "./assets/triggers/T1.png",
+      "description": "White trigger dispenser"
+    },
+    {
+      "id": "T2", 
+      "name": "CS 003 white foam",
+      "image": "./assets/triggers/T2.png",
+      "description": "Black trigger dispenser"
+    },
+    {
+      "id": "T3",
+      "name": "CS 011 white", 
+      "image": "./assets/triggers/T3.png",
+      "description": "Clear trigger dispenser"
+    },
+    {
+      "id": "T4",
+      "name": "CS 011 white foam",
+      "image": "./assets/triggers/T4.png", 
+      "description": "White trigger dispenser"
+    },
+    {
+      "id": "T5",
+      "name": "CS 001 white foam",
+      "image": "./assets/triggers/T5.png",
+      "description": "Black trigger dispenser"
+    },
+    {
+      "id": "T6",
+      "name": "CS 001 Tarnsparent white",
+      "image": "./assets/triggers/T6.png",
+      "description": "Silver trigger dispenser"
+    },
+    {
+      "id": "T7",
+      "name": "CS 001 red",
+      "image": "./assets/triggers/T7.png",
+      "description": "White trigger dispenser"
+    },
+    {
+      "id": "T8",
+      "name": "CS 001 black",
+      "image": "./assets/triggers/T8.png",
+      "description": "Black trigger dispenser"
+    },
+    {
+      "id": "T9",
+      "name": "CB 004",
+      "image": "./assets/triggers/T9.png",
+      "description": "Clear trigger dispenser"
+    },
+    {
+      "id": "T10",
+      "name": "CS 001 pink",
+      "image": "./assets/triggers/T10.png",
+      "description": "White trigger dispenser"
+    },
+    {
+      "id": "T11",
+      "name": "CS 001 blue ",
+      "image": "./assets/triggers/T11.png",
+      "description": "Black trigger dispenser"
+    },
+    {
+      "id": "T12",
+      "name": "CS 017 black",
+      "image": "./assets/triggers/T12.png",
+      "description": "Silver trigger dispenser"
+    },
+    {
+      "id": "T13",
+      "name": "CS 017 black foam",
+      "image": "./assets/triggers/T13.png",
+      "description": "White trigger dispenser"
+    },
+    {
+      "id": "T14",
+      "name": "CS 010 black foam",
+      "image": "./assets/triggers/T14.png",
+      "description": "Black trigger dispenser"
+    },
+    {
+      "id": "T15",
+      "name": "CB 003 white ",
+      "image": "./assets/triggers/T15.png",
+      "description": "Clear trigger dispenser"
+    },
+    {
+      "id": "T16",
+      "name": "CS 002-1 black",
+      "image": "./assets/triggers/T16.png",
+      "description": "White trigger dispenser"
+    },
+    {
+      "id": "T17",
+      "name": "CS 002-1 black",
+      "image": "./assets/triggers/T17.png",
+      "description": "Black trigger dispenser"
+    },
+    {
+      "id": "T18",
+      "name": "CS 002-1 black",
+      "image": "./assets/triggers/T18.png",
+      "description": "Silver trigger dispenser"
+    },
+    {
+      "id": "T19",
+      "name": "CS 002-1 black",
+      "image": "./assets/triggers/T19.png",
+      "description": "White trigger dispenser"
+    },
+    {
+      "id": "T20",
+      "name": "CS 002-1 black",
+      "image": "./assets/triggers/T20.png",
+      "description": "Black trigger dispenser"
+    },
+    {
+      "id": "T21",
+      "name": "CS 002-1 black",
+      "image": "./assets/triggers/T21.png",
+      "description": "Clear trigger dispenser"
+    },
+    {
+      "id": "T22",
+      "name": "CS 002-1 black",
+      "image": "./assets/triggers/T22.png",
+      "description": "White trigger dispenser"
+    }
+  ]
+
+}

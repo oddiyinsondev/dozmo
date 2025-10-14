@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOZMO - O'zbekistondagi eng katta yetkazib beruvchi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <!-- Mobile Layout: Menu Button (Left) -->
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Desktop Layout: Logo (Left) -->
+            <a class="navbar-brand d-none d-lg-block" href="#">
+                <img src="./assets/logo.png" alt="DOZMO Logo" class="logo-img">
+            </a>
+            
+            <!-- Mobile Layout: Logo (Center) -->
+            <a class="navbar-brand d-lg-none mobile-logo-center" href="#">
+                <img src="./assets/logo.png" alt="DOZMO Logo" class="logo-img">
+            </a>
+            
+            <!-- Mobile Layout: Language Selector (Right) -->
+            <div class="language-dropdown d-lg-none mobile-language-right">
+                <button class="btn btn-uzb" id="languageToggle">
+                    <i class="bi bi-globe"></i><span id="currentLang">UZB</span>
+                    <i class="bi bi-chevron-down ms-1"></i>
+                </button>
+                <div class="language-menu" id="languageMenu">
+                    <button class="language-option" onclick="changeLanguage('uz')">
+                        <i class="bi bi-globe"></i> UZB
+                    </button>
+                    <button class="language-option" onclick="changeLanguage('ru')">
+                        <i class="bi bi-globe"></i> RUS
+                    </button>
+                    <button class="language-option" onclick="changeLanguage('en')">
+                        <i class="bi bi-globe"></i> ENG
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Desktop Layout: Navigation Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" data-i18n="nav.about">Bu haqimizda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products" data-i18n="nav.products">Mahsulotlarimiz</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#customers" data-i18n="nav.customers">Mijozlarimiz</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" data-i18n="nav.contact">Bog'lanish</a>
+                    </li>
+                    <!-- Desktop Layout: Language switcher -->
+                    <li class="nav-item d-none d-lg-block">
+                        <div class="language-dropdown">
+                            <button class="btn btn-uzb" id="languageToggleDesktop">
+                                <i class="bi bi-globe"></i><span id="currentLangDesktop">UZB</span>
+                                <i class="bi bi-chevron-down ms-1"></i>
+                            </button>
+                            <div class="language-menu" id="languageMenuDesktop">
+                                <button class="language-option" onclick="changeLanguage('uz')">
+                                    <i class="bi bi-globe"></i> UZB
+                                </button>
+                                <button class="language-option" onclick="changeLanguage('ru')">
+                                    <i class="bi bi-globe"></i> RUS
+                                </button>
+                                <button class="language-option" onclick="changeLanguage('en')">
+                                    <i class="bi bi-globe"></i> ENG
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="container my-4">
+        <div class="hero-section">
+            <div class="row align-items-center">
+                <div class="col-lg-6 px-5">
+                    <div class="hero-content">
+                        
+                        <h1><span class="info" data-i18n="hero.subtitle">Trigger va dozotorlar</span> <span data-i18n="hero.title">O'ZBEKISTONDAGI ENG KATTA YETKAZIB BERUVCHISI.</span></h1>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary-custom d-none d-lg-block" onclick="redirectToTelegram()" data-i18n="hero.viewPrices">Narxlarni ko'rish</button>
+                            <!-- Desktop phone button -->
+                            <button class="btn btn-outline phone-number d-none d-lg-block">90 184 10 07</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="./assets/banner.png" alt="Trigger and Dispenser Products" class="img-fluid">
+                        <!-- Mobile buttons positioned below banner -->
+                        <div class="mobile-buttons-container d-lg-none">
+                            <button class="mobile-view-prices-btn" onclick="redirectToTelegram()" data-i18n="hero.viewPricesMobile">Narxlar ko'rish</button>
+                            <button class="phone-number mobile-phone-btn">90 184 10 07</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Features Section -->
+
+<!-- Features Section -->
+
+<section class="features-section py-5" id="about" style="background-color: #f7f8ff;">
+    <div class="container">
+      <h2 class="mb-3 dozmo-title" data-i18n="features.title">Nima uchun Dozmo?</h2>
+      <p class="text-muted mb-5 dozmo-description" data-i18n="features.description">
+        Biz sifat, ishonch va tezlikni birlashtirgan kompaniyamiz. Har bir mahsulotimiz sinovdan o'tgan va xalqaro standartlarga mos.
+      </p>
+  
+      <div class="row g-4 justify-content-center">
+        <!-- 1 -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="feature-card-new p-4 rounded-4 h-100" style="background-color:#2f2d75; color:#fff;">
+            <div class="d-flex align-items-center gap-4">
+              <div class="feature-icon-box bg-white rounded-3 d-flex align-items-center justify-content-center">
+                <img src="./assets/card1.png" alt="Import sifati" style="width: 100%;">
+              </div>
+              <div class="text-start">
+                <h5 class=" mb-2" data-i18n="features.quality.title">Import sifati</h5>
+                <p class="mb-0 small" data-i18n="features.quality.description">
+                  Uzoq xizmat muddati va bardoshli materiallar bilan ajralib turadi.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+                    <!-- 2 -->
+        <div class="col-lg-4 col-md-6 col-12">
+            <div class="feature-card-new p-4 rounded-4 h-100" style="background-color:#2f2d75; color:#fff;">
+              <div class="d-flex align-items-center gap-4">
+                <div class="feature-icon-box bg-white rounded-3 d-flex align-items-center justify-content-center">
+                  <img src="./assets/card2.png" alt="Tez yetkazib berish" style="width: 100%;">
+                </div>
+                <div class="text-start">
+                  <h5 class="mb-2" data-i18n="features.delivery.title">Tez yetkazib berish</h5>
+                  <p class="mb-0 small" data-i18n="features.delivery.description">
+                    O'zbekiston bo'ylab 1–3 ish kunida yetkazib berish xizmati mavjud. Omborda doim tayyor zaxira mavjud.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+  
+        <!-- 3 -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="feature-card-new p-4 rounded-4 h-100" style="background-color:#2f2d75; color:#fff;">
+            <div class="d-flex align-items-center gap-4">
+              <div class="feature-icon-box bg-white rounded-3 d-flex align-items-center justify-content-center">
+                <img src="./assets/card3.png" alt="Ishonchli hamkorlik" style="width: 100%;">
+              </div>
+              <div class="text-start">
+                <h5 class=" mb-2" data-i18n="features.partnership.title">Ishonchli hamkorlik</h5>
+                <p class="mb-0 small" data-i18n="features.partnership.description">
+                  Har bir mijozga individual yondashuv va kafolati mahsulot.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+  
+
+
+       
+
+  
+      </div>
+    </div>
+  </section>
+
+  
+    <!-- Triggers Product Section -->
+    <section class="product-section" id="products">
+        <div class="container">
+            <h3 data-i18n="products.triggers.title">Triggerlar</h3>
+            <p class="text-muted mb-4 dozatorlar-description" data-i18n="products.triggers.description">Bizda trigger va dozatorlarni 30 xildan oshiq turi mavjud</p>
+            <div class="product-grid-container">
+                <button class="nav-arrow nav-arrow-left d-none d-lg-flex trigger-prev-btn" onclick="prevTriggerPage()">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+                <div class="product-grid">
+                    <div class="row g-3" id="top-row">
+                        <!-- Top row products will be loaded dynamically -->
+                    </div>
+                    <div class="row g-3" id="bottom-row">
+                        <!-- Bottom row products will be loaded dynamically -->
+                    </div>
+                </div>
+                <button class="nav-arrow nav-arrow-right d-none d-lg-flex trigger-next-btn" onclick="nextTriggerPage()">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+                <!-- Mobile navigation buttons -->
+                <div class="mobile-nav-buttons d-lg-none">
+                    <button class="nav-arrow nav-arrow-left trigger-prev-btn" onclick="prevTriggerPage()">
+                        <i class="bi bi-chevron-left"></i>
+                    </button>
+                    <button class="nav-arrow nav-arrow-right trigger-next-btn" onclick="nextTriggerPage()">
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dispensers Product Section -->
+    <section class="product-section">
+        <div class="container">
+            <h3 class="mb-2" data-i18n="products.dispensers.title">Dozatorlar</h3>
+            <p class="text-muted mb-4 dozatorlar-description" data-i18n="products.dispensers.description">Suyuqlik uchun turli xil dozatorlar</p>
+            <div class="product-grid-container">
+                <button class="nav-arrow nav-arrow-left d-none d-lg-flex dozator-prev-btn" onclick="prevDozatorPage()">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+                <div class="product-grid dozator-cards-container">
+                    <!-- Dozator cards will be dynamically loaded here -->
+                    <div class="row g-3" id="dozator-top-row">
+                        <!-- Top row dozators will be loaded dynamically -->
+                    </div>
+                    <div class="row g-3" id="dozator-bottom-row">
+                        <!-- Bottom row dozators will be loaded dynamically -->
+                    </div>
+                </div>
+                <button class="nav-arrow nav-arrow-right d-none d-lg-flex dozator-next-btn" onclick="nextDozatorPage()">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+                <!-- Mobile navigation buttons -->
+                <div class="mobile-nav-buttons d-lg-none">
+                    <button class="nav-arrow nav-arrow-left dozator-prev-btn" onclick="prevDozatorPage()">
+                        <i class="bi bi-chevron-left"></i>
+                    </button>
+                    <button class="nav-arrow nav-arrow-right dozator-next-btn" onclick="nextDozatorPage()">
+                        <i class="bi bi-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+     <section class="gallery-section" id="customers">
+        <div class="container">
+            <h3 data-i18n="gallery.title">Bizga ishonch bildirgan mijozlarimiz</h3>
+            <p class="text-muted mb-4" data-i18n="gallery.description">Dozmo brendi O'zbekiston bozoridagi 80% yirik ishlab chiqaruvchilar bilan shartnoma asosida ishlab kelmoqda</p>
+            
+    <section class="gallery-section">
+    <div class="gallery-grid">
+
+    <!-- 1-qator -->
+    <div class="gallery-row row1">
+      <div class="track">
+        <img src="./assets/products/product1.png" alt="">
+        <img src="./assets/products/product2.png" alt="">
+        <img src="./assets/products/product3.png" alt="">
+        <img src="./assets/products/product4.png" alt="">
+        <img src="./assets/products/product5.png" alt="">
+        <img src="./assets/products/product6.png" alt="">
+        <img src="./assets/products/product7.png" alt="">
+        <img src="./assets/products/product8.png" alt="">
+
+        <!-- dublikatlar -->
+        <img src="./assets/products/product1.png" alt="">
+        <img src="./assets/products/product2.png" alt="">
+        <img src="./assets/products/product3.png" alt="">
+        <img src="./assets/products/product4.png" alt="">
+        <img src="./assets/products/product5.png" alt="">
+        <img src="./assets/products/product6.png" alt="">
+        <img src="./assets/products/product7.png" alt="">
+        <img src="./assets/products/product8.png" alt="">
+      </div>
+    </div>
+
+    <!-- 2-qator -->
+    <div class="gallery-row row2">
+      <div class="track">
+        <img src="./assets/products/product9.png" alt="">
+        <img src="./assets/products/product10.png" alt="">
+        <img src="./assets/products/product11.png" alt="">
+        <img src="./assets/products/product12.png" alt="">
+        <img src="./assets/products/product13.png" alt="">
+        <img src="./assets/products/product14.png" alt="">
+        <img src="./assets/products/product15.png" alt="">
+
+        <!-- dublikatlar -->
+        <img src="./assets/products/product9.png" alt="">
+        <img src="./assets/products/product10.png" alt="">
+        <img src="./assets/products/product11.png" alt="">
+        <img src="./assets/products/product12.png" alt="">
+        <img src="./assets/products/product13.png" alt="">
+        <img src="./assets/products/product14.png" alt="">
+        <img src="./assets/products/product15.png" alt="">
+      </div>
+    </div>
+
+    <!-- 3-qator -->
+    <div class="gallery-row row3">
+      <div class="track">
+        <img src="./assets/products/product16.png" alt="">
+        <img src="./assets/products/product17.png" alt="">
+        <img src="./assets/products/product18.png" alt="">
+        <img src="./assets/products/product19.png" alt="">
+        <img src="./assets/products/product20.png" alt="">
+        <img src="./assets/products/product21.png" alt="">
+        <img src="./assets/products/product22.png" alt="">
+  
+
+        <!-- dublikatlar -->
+        <img src="./assets/products/product16.png" alt="">
+        <img src="./assets/products/product17.png" alt="">
+        <img src="./assets/products/product18.png" alt="">
+        <img src="./assets/products/product19.png" alt="">
+        <img src="./assets/products/product20.png" alt="">
+        <img src="./assets/products/product21.png" alt="">
+        <img src="./assets/products/product22.png" alt="">
+      </div>
+    </div>
+
+  </div>
+</section>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h3 class="mb-2" data-i18n="contact.title">Bizning hamkorimizga aylaning</h3>
+            <p class="text-muted mb-4" data-i18n="contact.description">Hoziroq biz bilan bog'laning va bizning hamkorimizga aylaning.</p>
+            <div class="contact-wrapper">
+                <div class="row g-0">
+                    <div class="col-lg-5">
+                        <div class="contact-form">
+                            <h5 class="mb-4" data-i18n="contact.form.title">Ro'yxatdan o'tish</h5>
+                            <form>
+                                <div class="mb-3">
+                                    <input type="tel" class="form-control" data-i18n-placeholder="contact.form.phone" placeholder="Telefon:" required>
+                                </div>
+                                <div class="mb-">
+                                    <input type="text" class="form-control" data-i18n-placeholder="contact.form.name" placeholder="Ismingiz:" required>
+                                </div>
+                                <div class="mb-4">
+                                    <button type="submit" class="btn btn-primary-custom btn-submit" data-i18n="contact.form.submit">Ro'yxatdan o'tish</button>
+                                </div>
+                                <div class="address-section">
+                                    <h6 class="mb-2" data-i18n="contact.address.title">Manzil:</h6>
+                                    <p class="address-text" data-i18n="contact.address.text">Tashkent shahri, Chilonzor tumani, Do'mbrobod qurilish mollari markazi, Gavxar, 86</p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="map-container">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2996.5!2d69.2401!3d41.2995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b0cc379e9c3%3A0xa5a9323b4aa5cb98!2sChilonzor%2C%20Tashkent%2C%20Uzbekistan!5e0!3m2!1sen!2s!4v1234567890"
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="footer-logo">
+                        <img src="./assets/logo.png" alt="DOZMO Logo" class="footer-logo-img">
+                    </div>
+                    <p class="mb-0" data-i18n="footer.phone">Telefon: +998 90 184 10 07</p>
+                </div>
+                <div class="col-md-6">
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Telegram</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Updated language switching to load from JSON files -->
+ 
+  <script src="./script.js"></script>
+  <script>
+    
+        // Translations cache
+        let translations = {};
+        let currentLanguage = 'uz';
+
+        // Load translation file
+        async function loadTranslations(lang) {
+            try {
+                const response = await fetch(`./locales/${lang}.json`);
+                if (!response.ok) {
+                    throw new Error(`Failed to load ${lang}.json`);
+                }
+                translations[lang] = await response.json();
+                return translations[lang];
+            } catch (error) {
+                console.error('Error loading translations:', error);
+                return null;
+            }
+        }
+
+        // Get nested translation value
+        function getTranslation(lang, key) {
+            const keys = key.split('.');
+            let value = translations[lang];
+            for (const k of keys) {
+                value = value?.[k];
+                if (!value) return key;
+            }
+            return value;
+        }
+
+        async function changeLanguage(lang) {
+            // Load translations if not already loaded
+            if (!translations[lang]) {
+                await loadTranslations(lang);
+            }
+
+            currentLanguage = lang;
+            
+            // Update HTML lang attribute
+            document.documentElement.lang = lang;
+            
+            // Update all elements with data-i18n attribute
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                element.textContent = getTranslation(lang, key);
+            });
+            
+            // Update placeholder attributes
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(element => {
+                const key = element.getAttribute('data-i18n-placeholder');
+                element.placeholder = getTranslation(lang, key);
+            });
+            
+            // Update page title
+            const titles = {
+                uz: "DOZMO - O'zbekistondagi eng katta yetkazib beruvchi",
+                ru: "DOZMO - Крупнейший поставщик в Узбекистане",
+                en: "DOZMO - The Largest Supplier in Uzbekistan"
+            };
+            document.title = titles[lang];
+            
+            const langLabels = {
+                uz: 'UZB',
+                ru: 'RUS',
+                en: 'ENG'
+            };
+            
+            // Update both mobile and desktop language displays
+            const currentLangMobile = document.getElementById('currentLang');
+            const currentLangDesktop = document.getElementById('currentLangDesktop');
+            
+            if (currentLangMobile) {
+                currentLangMobile.textContent = langLabels[lang];
+            }
+            if (currentLangDesktop) {
+                currentLangDesktop.textContent = langLabels[lang];
+            }
+            
+            // Close dropdowns
+            const languageMenu = document.getElementById('languageMenu');
+            const languageMenuDesktop = document.getElementById('languageMenuDesktop');
+            
+            if (languageMenu) {
+                languageMenu.classList.remove('show');
+            }
+            if (languageMenuDesktop) {
+                languageMenuDesktop.classList.remove('show');
+            }
+            
+            // Save language preference
+            localStorage.setItem('preferredLanguage', lang);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const languageToggle = document.getElementById('languageToggle');
+            const languageMenu = document.getElementById('languageMenu');
+            const languageToggleDesktop = document.getElementById('languageToggleDesktop');
+            const languageMenuDesktop = document.getElementById('languageMenuDesktop');
+            
+            // Mobile language toggle
+            if (languageToggle && languageMenu) {
+                languageToggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    languageMenu.classList.toggle('show');
+                    // Close desktop menu if open
+                    if (languageMenuDesktop) {
+                        languageMenuDesktop.classList.remove('show');
+                    }
+                });
+            }
+            
+            // Desktop language toggle
+            if (languageToggleDesktop && languageMenuDesktop) {
+                languageToggleDesktop.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    languageMenuDesktop.classList.toggle('show');
+                    // Close mobile menu if open
+                    if (languageMenu) {
+                        languageMenu.classList.remove('show');
+                    }
+                });
+            }
+            
+            // Close dropdown when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!e.target.closest('.language-dropdown')) {
+                    if (languageMenu) {
+                        languageMenu.classList.remove('show');
+                    }
+                    if (languageMenuDesktop) {
+                        languageMenuDesktop.classList.remove('show');
+                    }
+                }
+            });
+        });
+
+        // Load saved language on page load
+        document.addEventListener('DOMContentLoaded', async function() {
+            const savedLang = localStorage.getItem('preferredLanguage') || 'uz';
+            
+            // Load initial language
+            await loadTranslations(savedLang);
+            
+            if (savedLang !== 'uz') {
+                await changeLanguage(savedLang);
+            }
+        });
+
+  </script>
+</body>
+</html>

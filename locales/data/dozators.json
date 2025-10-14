@@ -1,0 +1,106 @@
+{
+  "dozators": [
+    {
+      "id": "D1",
+      "name": "CS 006 white <br> CS 006 black",
+      "image": "./assets/dozators/D1.png",
+      "description": "Black dozator dispenser"
+    },
+    {
+      "id": "D2", 
+      "name": "CS 007 white <br> CS 007 black",
+      "image": "./assets/dozators/D2.png",
+      "description": "White dozator dispenser"
+    },
+    {
+      "id": "D3",
+      "name": "CS 019 white", 
+      "image": "./assets/dozators/D3.png",
+      "description": "Gold dozator dispenser"
+    },
+    {
+      "id": "D4",
+      "name": "CS 004 black",
+      "image": "./assets/dozators/D4.png", 
+      "description": "Silver dozator dispenser"
+    },
+    {
+      "id": "D5",
+      "name": "CS 063 pink",
+      "image": "./assets/dozators/D5.png",
+      "description": "Black dozator dispenser"
+    },
+    {
+      "id": "D6",
+      "name": "CS 004 white",
+      "image": "./assets/dozators/D6.png",
+      "description": "White dozator dispenser"
+    },
+    {
+      "id": "D7",
+      "name": "CS 024 khaki",
+      "image": "./assets/dozators/D7.png",
+      "description": "Gold dozator dispenser"
+    },
+    {
+      "id": "D8",
+      "name": "CS 013 white",
+      "image": "./assets/dozators/D8.png",
+      "description": "Silver dozator dispenser"
+    },
+    {
+      "id": "D9",
+      "name": "CS 014 black",
+      "image": "./assets/dozators/D9.png",
+      "description": "Black dozator dispenser"
+    },
+    {
+      "id": "D10",
+      "name": "CS 022 black white",
+      "image": "./assets/dozators/D10.png",
+      "description": "White dozator dispenser"
+    },
+    {
+      "id": "D11",
+      "name": "CS 022 black",
+      "image": "./assets/dozators/D11.png",
+      "description": "Gold dozator dispenser"
+    },
+    {
+      "id": "D12",
+      "name": "CS 022 black gold",
+      "image": "./assets/dozators/D12.png",
+      "description": "Silver dozator dispenser"
+    },
+    {
+      "id": "D13",
+      "name": "CS 063 yellow",
+      "image": "./assets/dozators/D13.png",
+      "description": "Black dozator dispenser"
+    },
+    {
+      "id": "D14",
+      "name": "CS 023 black gold",
+      "image": "./assets/dozators/D14.png",
+      "description": "White dozator dispenser"
+    },
+    {
+      "id": "D15",
+      "name": "CS 025 black",
+      "image": "./assets/dozators/D15.png",
+      "description": "Gold dozator dispenser"
+    },
+    {
+      "id": "D16",
+      "name": "CS 016",
+      "image": "./assets/dozators/D16.png",
+      "description": "Silver dozator dispenser"
+    },
+    {
+      "id": "D17",
+      "name": "CS 015",
+      "image": "./assets/dozators/D17.png",
+      "description": "Black dozator dispenser"
+    }
+  ]
+}

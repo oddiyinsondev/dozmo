@@ -1,0 +1,54 @@
+<svg width="200" height="300" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="300" fill="#f0f4f8" rx="10"/>
+  
+  <!-- Main Pump Dispenser -->
+  <g transform="translate(100, 50)">
+    <!-- Pump Head (Black) -->
+    <ellipse cx="0" cy="-20" rx="25" ry="15" fill="#1a1a1a"/>
+    <ellipse cx="0" cy="-15" rx="20" ry="12" fill="#2a2a2a"/>
+    
+    <!-- Nozzle (Black, angled) -->
+    <ellipse cx="-15" cy="-10" rx="8" ry="4" fill="#1a1a1a" transform="rotate(-15 0 0)"/>
+    <ellipse cx="-12" cy="-8" rx="6" ry="3" fill="#2a2a2a" transform="rotate(-15 0 0)"/>
+    
+    <!-- Collar (Black with white band) -->
+    <rect x="-20" y="0" width="40" height="25" fill="#1a1a1a" rx="3"/>
+    <rect x="-18" y="2" width="36" height="3" fill="#ffffff"/>
+    <rect x="-18" y="8" width="36" height="2" fill="#ffffff"/>
+    <rect x="-18" y="12" width="36" height="2" fill="#ffffff"/>
+    
+    <!-- Pump Mechanism (White) -->
+    <rect x="-15" y="25" width="30" height="40" fill="#ffffff" rx="5"/>
+    <rect x="-12" y="28" width="24" height="34" fill="#f8f8f8" rx="3"/>
+    
+    <!-- Dip Tube Connector (White, ribbed) -->
+    <rect x="-12" y="65" width="24" height="15" fill="#ffffff" rx="2"/>
+    <rect x="-10" y="67" width="20" height="2" fill="#e0e0e0"/>
+    <rect x="-10" y="71" width="20" height="2" fill="#e0e0e0"/>
+    <rect x="-10" y="75" width="20" height="2" fill="#e0e0e0"/>
+    
+    <!-- Dip Tube (White, extending down) -->
+    <rect x="-8" y="80" width="16" height="60" fill="#ffffff" rx="1"/>
+    <rect x="-6" y="82" width="12" height="56" fill="#f0f0f0" rx="1"/>
+  </g>
+  
+  <!-- Secondary Component (Travel Lock) -->
+  <g transform="translate(50, 180)">
+    <!-- Mushroom-like cap -->
+    <ellipse cx="0" cy="-10" rx="18" ry="12" fill="#1a1a1a"/>
+    <ellipse cx="0" cy="-5" rx="15" ry="10" fill="#2a2a2a"/>
+    
+    <!-- Threaded base -->
+    <rect x="-12" y="0" width="24" height="20" fill="#1a1a1a" rx="3"/>
+    <rect x="-10" y="2" width="20" height="2" fill="#ffffff"/>
+    <rect x="-10" y="6" width="20" height="2" fill="#ffffff"/>
+    <rect x="-10" y="10" width="20" height="2" fill="#ffffff"/>
+    <rect x="-10" y="14" width="20" height="2" fill="#ffffff"/>
+  </g>
+  
+  <!-- Product Label -->
+  <rect x="20" y="250" width="160" height="40" fill="#1e3a8a" rx="5"/>
+  <text x="100" y="275" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">CS 022 black white</text>
+</svg>
+

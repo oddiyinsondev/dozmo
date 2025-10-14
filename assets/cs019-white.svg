@@ -1,0 +1,40 @@
+<svg width="200" height="300" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="300" fill="#f8f9fa" rx="10"/>
+  
+  <!-- Main Pump Dispenser CS 019 White -->
+  <g transform="translate(100, 50)">
+    <!-- Pump Head (White, curved upwards) -->
+    <path d="M -20 -25 Q -20 -35 0 -30 Q 20 -35 20 -25 L 20 -15 Q 20 -5 0 -10 Q -20 -5 -20 -15 Z" fill="#ffffff"/>
+    <path d="M -18 -23 Q -18 -31 0 -27 Q 18 -31 18 -23 L 18 -17 Q 18 -9 0 -13 Q -18 -9 -18 -17 Z" fill="#f8f8f8"/>
+    
+    <!-- Curved extension -->
+    <ellipse cx="0" cy="-20" rx="20" ry="8" fill="#ffffff"/>
+    
+    <!-- Collar (White, ribbed/textured) -->
+    <rect x="-20" y="0" width="40" height="25" fill="#ffffff" rx="3"/>
+    <rect x="-18" y="2" width="36" height="3" fill="#f0f0f0"/>
+    <rect x="-18" y="7" width="36" height="3" fill="#f0f0f0"/>
+    <rect x="-18" y="12" width="36" height="3" fill="#f0f0f0"/>
+    <rect x="-18" y="17" width="36" height="3" fill="#f0f0f0"/>
+    
+    <!-- Pump Mechanism (White) -->
+    <rect x="-15" y="25" width="30" height="35" fill="#ffffff" rx="5"/>
+    <rect x="-12" y="28" width="24" height="29" fill="#f0f0f0" rx="3"/>
+    
+    <!-- Dip Tube (Transparent) -->
+    <rect x="-8" y="60" width="16" height="50" fill="#e8f4f8" stroke="#d0d0d0" stroke-width="1" rx="1"/>
+  </g>
+  
+  <!-- Travel Lock (White teardrop) -->
+  <g transform="translate(50, 180)">
+    <ellipse cx="0" cy="-5" rx="12" ry="8" fill="#ffffff"/>
+    <ellipse cx="0" cy="0" rx="10" ry="6" fill="#f8f8f8"/>
+    <rect x="-8" y="2" width="16" height="12" fill="#ffffff" rx="2"/>
+  </g>
+  
+  <!-- Product Label -->
+  <rect x="20" y="250" width="160" height="40" fill="#1e3a8a" rx="5"/>
+  <text x="100" y="270" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">CS 019 white</text>
+</svg>
+

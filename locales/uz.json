@@ -1,0 +1,70 @@
+{
+    "nav": {
+      "about": "Bu haqimizda",
+      "products": "Mahsulotlarimiz",
+      "customers": "Mijozlarimiz",
+      "contact": "Bog'lanish"
+    },
+    "hero": {
+      "subtitle": "Trigger va dozotorlar",
+      "title": "O'ZBEKISTONDAGI ENG KATTA YETKAZIB BERUVCHISI.",
+      "viewPrices": "Narxlarni ko'rish",
+      "viewPricesMobile": "Narxlar ko'rish"
+    },
+    "features": {
+      "title": "Nima uchun Dozmo?",
+      "description": "Biz sifat, ishonch va tezlikni birlashtirgan kompaniyamiz. Har bir mahsulotimiz sinovdan o'tgan va xalqaro standartlarga mos.",
+      "quality": {
+        "title": "Import sifati",
+        "description": "Uzoq xizmat muddati va bardoshli materiallar bilan ajralib turadi."
+      },
+      "delivery": {
+        "title": "Tez yetkazib berish",
+        "description": "O'zbekiston bo'ylab 1–3 ish kunida yetkazib berish xizmati mavjud. Omborda doim tayyor zaxira mavjud."
+      },
+      "partnership": {
+        "title": "Ishonchli hamkorlik",
+        "description": "Har bir mijozga individual yondashuv va kafolati mahsulot."
+      }
+    },
+    "products": {
+      "triggers": {
+        "title": "Triggerlar",
+        "description": "Bizda trigger va dozatorlarni 30 xildan oshiq turi mavjud"
+      },
+      "dispensers": {
+        "title": "Dozatorlar",
+        "description": "Suyuqlik uchun turli xil dozatorlar"
+      }
+    },
+    "gallery": {
+      "title": "Bizga ishonch bildirgan mijozlarimiz",
+      "description": "Mahsulotlarimizdan foydalanayotgan mijozlarimiz"
+    },
+    "contact": {
+      "title": "Bizning hamkorimizga aylaning",
+      "description": "Hoziroq biz bilan bog'laning va bizning hamkorimizga aylaning.",
+      "form": {
+        "title": "Ro'yxatdan o'tish",
+        "phone": "Telefon:",
+        "name": "Ismingiz:",
+        "submit": "Yuborish"
+      },
+      "address": {
+        "title": "Manzil:",
+        "text": "Tashkent shahri, Chilonzor tumani, Do'mbrobod qurilish mollari markazi, Gavxar, 86"
+      }
+    },
+    "footer": {
+      "phone": "Telefon: +998 90 184 10 07"
+    },
+    "prices": {
+      "title": "Mahsulot narxlari",
+      "triggers": "Triggerlar",
+      "dispensers": "Dozatorlar",
+      "note": "Barcha narxlar 1 dona uchun. Katta hajmdagi buyurtmalar uchun chegirmalar mavjud.",
+      "close": "Yopish",
+      "call": "Qo'ng'iroq qilish"
+    }
+  }
+  
