@@ -98,37 +98,37 @@
     },
     {
       "id": "T17",
-      "name": "CS 002-1 black",
+      "name": "CS 002-1 white",
       "image": "./assets/triggers/T17.png",
       "description": "Black trigger dispenser"
     },
     {
       "id": "T18",
-      "name": "CS 002-1 black",
+      "name": "CS 002-1 green",
       "image": "./assets/triggers/T18.png",
       "description": "Silver trigger dispenser"
     },
     {
       "id": "T19",
-      "name": "CS 002-1 black",
+      "name": "CS 002-1 blue",
       "image": "./assets/triggers/T19.png",
       "description": "White trigger dispenser"
     },
     {
       "id": "T20",
-      "name": "CS 002-1 black",
+      "name": "CS 002-1 yellow",
       "image": "./assets/triggers/T20.png",
       "description": "Black trigger dispenser"
     },
     {
       "id": "T21",
-      "name": "CS 002-1 black",
+      "name": "CS 002-1 red",
       "image": "./assets/triggers/T21.png",
       "description": "Clear trigger dispenser"
     },
     {
       "id": "T22",
-      "name": "CS 002-1 black",
+      "name": "CS 002-1 white",
       "image": "./assets/triggers/T22.png",
       "description": "White trigger dispenser"
     }

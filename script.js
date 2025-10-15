@@ -1,8 +1,15 @@
 
 
         // Telegram Bot Configuration
-        const TELEGRAM_BOT_TOKEN = 'YOUR_BOT_TOKEN_HERE'; // Replace with your actual bot token
-        const TELEGRAM_CHAT_ID = 'YOUR_CHAT_ID_HERE'; // Replace with your chat ID
+        const TELEGRAM_BOT_TOKEN = '7961694574:AAHZWpwcwAxH56NRWxV5gCbL9kLO4-JPs0k'; // Your bot token
+        const TELEGRAM_CHAT_ID = '-1003156219577'; // Your channel ID
+        
+        // Note: To set up your Telegram bot:
+        // 1. Message @BotFather on Telegram
+        // 2. Create a new bot with /newbot command
+        // 3. Get your bot token and replace 'YOUR_BOT_TOKEN_HERE'
+        // 4. Get your chat ID and replace 'YOUR_CHAT_ID_HERE'
+        // 5. Make sure your bot is added to the channel and has admin rights
 
         // Function to redirect to Telegram profile
         function redirectToTelegram() {
@@ -11,14 +18,15 @@
 
         // Form submission handler
         document.addEventListener('DOMContentLoaded', function() {
-            const form = document.querySelector('.contact-form form');
+            const form = document.getElementById('contactForm');
             const submitBtn = document.querySelector('.btn-submit');
             
-            form.addEventListener('submit', async function(e) {
-                e.preventDefault();
-                
-                const phone = form.querySelector('input[type="tel"]').value;
-                const name = form.querySelector('input[type="text"]').value;
+            if (form && submitBtn) {
+                form.addEventListener('submit', async function(e) {
+                    e.preventDefault();
+                    
+                    const phone = document.getElementById('phoneInput').value;
+                    const name = document.getElementById('nameInput').value;
                 
                 // Validate form
                 if (!phone || !name) {
@@ -44,6 +52,7 @@
                     submitBtn.disabled = false;
                 }
             });
+            }
         });
 
         // Function to send data to Telegram

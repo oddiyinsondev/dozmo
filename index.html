@@ -349,12 +349,12 @@
                     <div class="col-lg-5">
                         <div class="contact-form">
                             <h5 class="mb-4" data-i18n="contact.form.title">Ro'yxatdan o'tish</h5>
-                            <form>
+                            <form id="contactForm">
                                 <div class="mb-3">
-                                    <input type="tel" class="form-control" data-i18n-placeholder="contact.form.phone" placeholder="Telefon:" required>
+                                    <input type="tel" id="phoneInput" class="form-control" data-i18n-placeholder="contact.form.phone" placeholder="Telefon:" required>
                                 </div>
-                                <div class="mb-">
-                                    <input type="text" class="form-control" data-i18n-placeholder="contact.form.name" placeholder="Ismingiz:" required>
+                                <div class="mb-3">
+                                    <input type="text" id="nameInput" class="form-control" data-i18n-placeholder="contact.form.name" placeholder="Ismingiz:" required>
                                 </div>
                                 <div class="mb-4">
                                     <button type="submit" class="btn btn-primary-custom btn-submit" data-i18n="contact.form.submit">Ro'yxatdan o'tish</button>
@@ -368,14 +368,9 @@
                     </div>
                     <div class="col-lg-7">
                         <div class="map-container">
-                            <iframe 
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2996.5!2d69.2401!3d41.2995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b0cc379e9c3%3A0xa5a9323b4aa5cb98!2sChilonzor%2C%20Tashkent%2C%20Uzbekistan!5e0!3m2!1sen!2s!4v1234567890"
-                                width="100%" 
-                                height="100%" 
-                                style="border:0;" 
-                                allowfullscreen="" 
-                                loading="lazy">
-                            </iframe>
+                            <section>
+                                <div id="yandex-map"></div>
+                            </section>
                         </div>
                     </div>
                 </div>
@@ -560,5 +555,40 @@
         });
 
   </script>
+    <!-- Yandex Maps API -->
+    <script src="https://api-maps.yandex.ru/2.1/?lang=uz_UZ" type="text/javascript"></script>
+
+    <script>
+        ymaps.ready(initYandexMap);
+
+        function initYandexMap() {
+            var myMap = new ymaps.Map("yandex-map", {
+                center: [41.253654, 69.200038],
+                zoom: 16,
+                controls: ['zoomControl', 'fullscreenControl']
+            });
+
+            var myPlacemark = new ymaps.Placemark(
+                [41.253654, 69.200038],
+                {
+                    hintContent: "DOZMO ofisi",
+                    balloonContent: "Toshkent, Bog'i boston 3A, University of Management and Development yonida"
+                },
+                { iconColor: '#2F2D75' }
+            );
+
+            myMap.geoObjects.add(myPlacemark);
+
+            // Har safar o‘lcham o‘zgarsa xaritani yangilash
+            window.addEventListener('resize', () => {
+                myMap.container.fitToViewport();
+            });
+
+            // Yuklangandan keyin ham moslashsin
+            setTimeout(() => {
+                myMap.container.fitToViewport();
+            }, 500);
+        }
+    </script>
 </body>
 </html>

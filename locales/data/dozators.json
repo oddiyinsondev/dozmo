@@ -101,6 +101,12 @@
       "name": "CS 015",
       "image": "./assets/dozators/D17.png",
       "description": "Black dozator dispenser"
+    },
+     {
+      "id": "D18",
+      "name": "CS 063 blue",
+      "image": "./assets/dozators/D18.png",
+      "description": "Black dozator dispenser"
     }
   ]
 }
